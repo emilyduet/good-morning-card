@@ -6,6 +6,8 @@
 
 **直接用（手機、電腦都可以，不用下載、不用註冊）：https://emilyduet.github.io/good-morning-card/**
 
+影片：https://youtu.be/3iKrzEV8iuc
+
 ![荷花](media/lotus.jpg)
 
 ## 怎麼用
